@@ -1,12 +1,12 @@
 {
-    "version": "2.11.0",
+    "version": "2.12.0",
     "description": "Open-source mod manager from Nexus Mods",
     "homepage": "https://www.nexusmods.com/about/vortex",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Nexus-Mods/Vortex/releases/download/v2.11.0/vortex-setup-2.11.0.exe#/dl.7z",
-            "hash": "sha512:e8cbc90a393ebf773e9b1aa29eeaa8e09d5c07c77659ffe62e50231e105f0d680f61b14a84cedd13b5ba21ce71d3d582342dc6f65961851f9f6a1561409d4c62",
+            "url": "https://github.com/Nexus-Mods/Vortex/releases/download/v2.12.0/vortex-setup-2.12.0.exe#/dl.7z",
+            "hash": "sha512:f8e0fd6024ad5301ee3ae0d36cf09ce085b598873e6e9ef592d997d968b8f423422586a2a1d603f68eb9a3eb5be9c10794a35dc11c2637fb3839a699fba3245f",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Recurse"
